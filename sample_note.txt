@@ -1,0 +1,6 @@
+VirtualWorks practice note
+==========================
+
+This is a harmless text file for the File Protection Utility task.
+Encrypt it, delete nothing, decrypt it to a new file, and compare the SHA-256 hash of the
+result with SHA256SUMS.txt. If the hashes match, every byte came back exactly.
